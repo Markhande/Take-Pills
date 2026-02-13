@@ -1,4 +1,4 @@
-package com.hemant.pillalert
+package com.hemant.pillalert.view
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
